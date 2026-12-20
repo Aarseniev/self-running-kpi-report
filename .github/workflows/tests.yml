@@ -17,5 +17,5 @@ jobs:
       - run: docker build -q -t kpi-demo .
       - run: |
           docker run -d --name demo -e ANTHROPIC_API_KEY=none -p 8000:8000 kpi-demo
-          curl -fsS --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:8000/healthz
+          curl -fsS --retry 10 --retry-all-errors --retry-delay 1 http://127.0.0.1:8000/healthz
           test "$(curl -s -o /dev/null -w '%{http_code}' -d '{}' http://127.0.0.1:8000/comment)" = 400
