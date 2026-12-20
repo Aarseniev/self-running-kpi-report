@@ -1,0 +1,6 @@
+**
+!demo/package.json
+!demo/package-lock.json
+!demo/server.mjs
+!demo/load.mjs
+!sheets/Logic.gs

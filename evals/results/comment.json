@@ -1,0 +1,333 @@
+{
+ "total": {
+  "comments": 40,
+  "right at the first try": 40,
+  "right after a correction": 0,
+  "plain comment used": 0,
+  "median seconds": 2.825,
+  "longest seconds": 4.928,
+  "average usd": 0.00037859000000000005
+ },
+ "comments": [
+  {
+   "text": "Revenue rose to $38,240, up 76.1% from $21,720 the month before. Revenue was $4,240 above the target of $34,000. Orders went from 104 to 138, and the average order went from $213.19 to $278.87. Wholesale brought $14,611 more, from $16,210 to $30,821, and the online shop brought $2,530 more, from $3,411 to $5,941. The tea room lost $621 of revenue, falling from $2,098 to $1,477.",
+   "tries": 1,
+   "usd": 0.0002168,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.845
+  },
+  {
+   "text": "Revenue rose to €32,224, up 13.8% from €28,309 the month before. Orders rose from 86 to 108, while the average order fell from €331.75 to €300.22. Wholesale brought €2,641 more, and the tea room and online shop each added more as well. Darjeeling First Flush 100 g, Assam Breakfast 250 g and Tea Tasting Box each brought in more revenue, while Glass Teapot 800 ml lost €948. Refunds fell to 0.6% of sales (€200) from 0.8%, and gross margin rose from 41.1% to 42.0%.",
+   "tries": 1,
+   "usd": 0.0002434,
+   "checked": true,
+   "wrong": [],
+   "seconds": 2.269
+  },
+  {
+   "text": "Revenue was £21,689, down 5.0% from £22,825 the month before. Wholesale lost £1,509 of revenue, going from £18,406 to £16,897. Glass Teapot 800 ml brought £3,035 more, going from £5,330 to £8,365. Jasmine Pearls 50 g lost £1,810 of revenue, going from £2,945 to £1,135, and Tea Tasting Box lost £1,481, going from £5,360 to £3,879. Orders went from 96 to 87, and the average order went from £239.01 to £251.84.",
+   "tries": 1,
+   "usd": 0.0004563,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.387
+  },
+  {
+   "text": "Revenue rose to €24,622, up 134.7% from €10,492 the month before, and it beat the €12,000 target by €12,622. Orders went from 69 to 123, and the average order rose from €153.51 to €201.85. Wholesale brought €11,388 more, the biggest gain, and the online shop brought €3,193 more. The tea room lost €450 of revenue, falling from €1,741 to €1,291. The Tea Tasting Box brought €4,814 more, the Glass Teapot 800 ml €2,435 more, and the Darjeeling First Flush 100 g €2,220 more.",
+   "tries": 1,
+   "usd": 0.0002433,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.37
+  },
+  {
+   "text": "Revenue was £20,746 in November 2026, up 77.5% from £11,691 the month before. Orders went from 44 to 68, and the average order went from £265.70 to £307.12. Wholesale brought £8,447 more (from £8,547 to £16,994), the Online shop brought £454 more (from £1,850 to £2,304), and the Tea room brought £154 more (from £1,294 to £1,448). Tea Tasting Box brought £3,932 more (from £1,879 to £5,811), and Jasmine Pearls 50 g brought £2,011 more (from £562 to £2,573). Assam Breakfast 250 g brought £1,399 more (from £1,932 to £3,331), and Darjeeling First Flush 100 g brought £764 more (from £2,189 to £2,953).",
+   "tries": 1,
+   "usd": 0.0005525,
+   "checked": true,
+   "wrong": [],
+   "seconds": 4.252
+  },
+  {
+   "text": "Revenue was $33,933, up 345.2% from $7,623 the month before. Orders rose from 29 to 119, and the average order went from $263.26 to $287.29. Wholesale brought $20,567 more, from $6,336 to $26,903, and the online shop brought $4,461 more. The Tea Tasting Box brought $8,293 more and the Glass Teapot 800 ml brought $7,201 more. Of 61 customers, 41 were new.",
+   "tries": 1,
+   "usd": 0.0004154,
+   "checked": true,
+   "wrong": [],
+   "seconds": 2.744
+  },
+  {
+   "text": "Revenue fell to £10,263 this November, down 23.1% from £13,341 the month before. Fewer orders explain much of the drop, going from 56 the month before to 40, while the average order rose from £238.74 to £258.30. Wholesale lost the most, down £1,741, followed by the online shop down £707 and the tea room down £631. By product, the Glass Teapot 800 ml lost £1,254 and the Tea Tasting Box lost £873, with smaller falls on the other products. Refunds rose from 0.2% to 0.7% of sales, and the gross margin fell from 44.3% to 42.7%.",
+   "tries": 1,
+   "usd": 0.0002469,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.563
+  },
+  {
+   "text": "Revenue rose sharply this month, to €34,183 from €8,938 the month before, an increase of 282.4%. Orders went from 28 the month before to 148 this month. The average order fell from €322.98 the month before to €233.33 this month. Wholesale brought in €18,585 more than the month before, and the online shop and tea room added €5,621 and €1,039 more. The biggest product gains were the Glass Teapot 800 ml, up €5,313, and the Tea Tasting Box, up €5,105.",
+   "tries": 1,
+   "usd": 0.0002209,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.391
+  },
+  {
+   "text": "Revenue fell to $8,026 this month, down 34.9% from $12,332 the month before. Orders dropped from 48 to 30, while the average order rose from $258.64 to $268.50. Most of the drop came from wholesale, which lost $3,708 of revenue, falling from $9,626 to $5,918. The biggest product losses were Peppermint Leaves 80 g, down $1,176, and Rooibos Vanilla 100 g, down $1,155. The tea room lost $384 and the online shop lost $213 of revenue.",
+   "tries": 1,
+   "usd": 0.0002273,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.373
+  },
+  {
+   "text": "Revenue was $27,357, up 104.6% from $13,372 the month before. Revenue was $9,643 below the target of $37,000. Orders went from 55 to 136 the month before, while the average order went from $244.38 to $202.66. Wholesale brought $9,490 more, rising from $10,343 to $19,833, and the Online shop brought $2,920 more. The Glass Teapot 800 ml brought $5,105 more, from $2,623 to $7,728.",
+   "tries": 1,
+   "usd": 0.000441,
+   "checked": true,
+   "wrong": [],
+   "seconds": 2.964
+  },
+  {
+   "text": "Revenue was £28,848 in November 2026, up 3.5% from £27,865 in the month before. Revenue was £8,152 below the target of £37,000. Orders fell from 103 to 88 in the month before, while the average order rose from £272.64 to £329.63. Wholesale brought in £2,922 more, from £22,168 to £25,090, while the online shop lost £1,370 and the tea room lost £568. Tea Tasting Box brought in £1,500 more and Assam Breakfast 250 g brought in £1,188 more, while Earl Grey 100 g lost £1,198 and Darjeeling First Flush 100 g lost £1,063.",
+   "tries": 1,
+   "usd": 0.0004685,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.114
+  },
+  {
+   "text": "Revenue was €24,579, up 0.1% from €24,560 the month before, and €3,579 above the target of €21,000. Orders fell from 135 to 111, while the average order rose from €184.87 to €223.78. Wholesale brought €1,852 more (from €16,232 to €18,084), while the tea room lost €1,075 (from €3,705 to €2,630) and the online shop lost €758 (from €4,623 to €3,865). Glass Teapot 800 ml brought €1,490 more (from €4,475 to €5,965), while Tea Tasting Box lost €1,459 (from €6,049 to €4,590) and Assam Breakfast 250 g lost €952 (from €3,384 to €2,432). Refunds fell from 1.6% to 1.0% of sales (€261), and the gross margin went from 45.9% to 44.0%.",
+   "tries": 1,
+   "usd": 0.0005195999999999999,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.251
+  },
+  {
+   "text": "Revenue rose 22.9% to €27,914 compared with the month before, when it was €22,710. Orders went up from 80 to 132, while the average order fell from €288.01 to €213.37. Wholesale brought €1,934 more, rising from €18,574 to €20,508, and the online shop brought €2,025 more, rising from €2,514 to €4,539. The tea room brought €1,245 more, rising from €1,622 to €2,867. The Glass Teapot 800 ml brought €3,031 more, rising from €5,152 to €8,183, and the biggest gain came from this product.",
+   "tries": 1,
+   "usd": 0.0002327,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.37
+  },
+  {
+   "text": "Revenue was $16,180, down 42.4% from $28,097 in the month before. That was $8,820 below the target of $25,000. Orders fell from 102 to 79, and the average order went from $276.37 to $207.92. Wholesale had the largest loss, down $11,292 (from $22,726 to $11,434), while the online shop lost $622 (from $3,813 to $3,191). By product, Darjeeling First Flush 100 g lost $4,160, Tea Tasting Box lost $2,473, Assam Breakfast 250 g lost $1,724, and Glass Teapot 800 ml lost $1,616.",
+   "tries": 1,
+   "usd": 0.00048229999999999996,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.177
+  },
+  {
+   "text": "Revenue was £26,564, up 29.8% from £20,471 the month before. Orders rose from 107 to 137. Wholesale brought £5,694 more, from £14,097 to £19,791 the month before, and the online shop brought £363 more, from £4,243 to £4,606. Tea Tasting Box brought £3,592 more, Glass Teapot 800 ml brought £1,558 more, and Jasmine Pearls 50 g brought £1,170 more, while Assam Breakfast 250 g lost £767 of revenue, from £2,607 to £1,840. Refunds rose from 0.9% to 1.4% of sales (£383), and the gross margin fell from 45.5% to 43.3%.",
+   "tries": 1,
+   "usd": 0.0005628,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.808
+  },
+  {
+   "text": "Revenue fell to £11,824 this November, down 35.0% from £18,178 the month before. That left it £10,176 below the £22,000 target. Most of the drop came from wholesale, which lost £6,094 of revenue, falling from £15,054 to £8,960. The Glass Teapot 800 ml lost £3,163, and Jasmine Pearls 50 g lost £1,317 of revenue. The average order dropped from £309.87 to £201.57.",
+   "tries": 1,
+   "usd": 0.0002084,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.377
+  },
+  {
+   "text": "Revenue rose to $29,091, up 371.8% from $6,166 the month before. Orders grew from 40 to 113, and the average order went from $156.20 to $259.35. Wholesale brought in $18,823 more, from $3,975 to $22,798, and was the largest source of the increase. Tea Tasting Box and Glass Teapot 800 ml were the biggest product gains, adding $7,512 and $5,872. The gross margin went from 46.8% to 43.7%, and 38 of 56 customers were new.",
+   "tries": 1,
+   "usd": 0.000223,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.389
+  },
+  {
+   "text": "Revenue fell to €21,281 in November 2026, down 33.9% from €32,182 the month before. Revenue was €9,719 below the target of €31,000. Orders dropped from 143 to 91, while the average order rose from €227.19 to €235.13. Wholesale accounted for the largest loss, down €7,426 from €23,880 to €16,454. The online shop lost €2,884, going from €5,949 to €3,065, and the tea room lost €591, going from €2,353 to €1,762.",
+   "tries": 1,
+   "usd": 0.0002228,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.311
+  },
+  {
+   "text": "Revenue fell by 58.2% this month, from £23,727 in the month before to £9,926. Orders dropped from 85 to 38, while the average order went from £279.58 to £263.01. Wholesale accounted for the largest drop, losing £9,627 of revenue, followed by the online shop at £2,653 and the tea room at £1,521. By product, the Glass Teapot 800 ml lost £4,649, the Tea Tasting Box lost £3,615, the Assam Breakfast 250 g lost £2,977, and the Rooibos Vanilla 100 g lost £805. Refunds rose from 0.2% to 0.7% of sales, which is £69, and the gross margin went from 43.9% to 42.3%.",
+   "tries": 1,
+   "usd": 0.0002665,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.585
+  },
+  {
+   "text": "Revenue rose sharply to £25,293, up 179.3% from £9,056 the month before. Wholesale brought the largest share of the gain, up £12,500 from £6,835 to £19,335. Orders went from 33 to 103, while the average order fell from £276.33 to £246.32. The Online shop added £2,563 and the Tea room added £1,174. Tea Tasting Box, Glass Teapot 800 ml, Assam Breakfast 250 g and Darjeeling First Flush 100 g each rose in sales.",
+   "tries": 1,
+   "usd": 0.00023070000000000002,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.525
+  },
+  {
+   "text": "Revenue fell to €9,204, down 45.4% from €16,872 the month before. Orders dropped from 94 to 42, while the average order rose from €181.96 to €221.79. Wholesale lost €5,341 of revenue, the Online shop lost €1,994, and the Tea room lost €333. By product, Tea Tasting Box lost €2,487, Jasmine Pearls 50 g lost €1,652, Assam Breakfast 250 g lost €1,256, and Darjeeling First Flush 100 g lost €1,221.",
+   "tries": 1,
+   "usd": 0.00042409999999999995,
+   "checked": true,
+   "wrong": [],
+   "seconds": 2.764
+  },
+  {
+   "text": "Revenue was $22,939, down 12.1% from $26,105 the month before. Wholesale lost $5,126 of revenue, going from $21,648 to $16,522. Tea room brought $1,734 more and online shop brought $227 more. Darjeeling First Flush 100 g lost $1,651 of revenue, Glass Teapot 800 ml lost $603, Assam Breakfast 250 g lost $595, and Earl Grey 100 g lost $526. Orders went from 95 to 99, while the average order went from $277.91 to $233.31.",
+   "tries": 1,
+   "usd": 0.0005013999999999999,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.104
+  },
+  {
+   "text": "Revenue was €15,684, down 5.3% from the month before. Revenue was €24,316 below the €40,000 target. Orders went from 72 to 98, but the average order went from €231.92 to €161.26. Wholesale lost €1,657 of revenue, and Darjeeling First Flush 100 g lost €2,077, while Tea room brought €590 more and Peppermint Leaves 80 g brought €1,150 more. Online shop brought €198 more, Glass Teapot 800 ml brought €738 more, and Tea Tasting Box lost €795.",
+   "tries": 1,
+   "usd": 0.0002381,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.354
+  },
+  {
+   "text": "Revenue rose to $23,456, up 16.8% from $20,086 the month before, but it was still $5,544 below the target of $29,000. Orders rose from 69 to 98, while the average order fell from $293.70 to $241.22. Wholesale brought $1,751 more, and the online shop brought $932 more and the tea room brought $688 more. Tea Tasting Box, Darjeeling First Flush 100 g and Assam Breakfast 250 g brought more revenue, but Glass Teapot 800 ml lost $4,472 of revenue. The gross margin rose from 40.6% to 43.7%, and 26 of 58 customers were new.",
+   "tries": 1,
+   "usd": 0.0002553,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.445
+  },
+  {
+   "text": "Revenue rose 7.1% to €24,441 from €22,810 the month before. Orders fell from 105 to 94, but the average order rose from €219.42 to €261.48. Wholesale brought in €4,076 more than the month before, going from €15,559 to €19,635. The online shop lost €1,592 of revenue, falling from €4,958 to €3,366, and the tea room lost €853, falling from €2,293 to €1,440. Glass Teapot 800 ml brought in €3,195 more, going from €4,678 to €7,873, while Jasmine Pearls 50 g lost €1,276 and Darjeeling First Flush 100 g lost €1,086.",
+   "tries": 1,
+   "usd": 0.0002515,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.431
+  },
+  {
+   "text": "Revenue was $24,917, down 9.1% from $27,398 the month before. Wholesale lost $2,729 of revenue, from $21,257 to $18,528. Tea room brought $763 more, from $1,396 to $2,159, while Online shop lost $515 of revenue, from $4,745 to $4,230. Jasmine Pearls 50 g brought $1,199 more, while Darjeeling First Flush 100 g lost $998, Tea Tasting Box lost $887, and Glass Teapot 800 ml lost $716. Orders went from 116 to 119, but the average order went from $237.97 to $212.29.",
+   "tries": 1,
+   "usd": 0.000493,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.693
+  },
+  {
+   "text": "Revenue fell 25.0% to £22,231 from £29,626 the month before. Orders dropped from 124 to 88, while the average order rose from £241.68 to £254.53. Most of the drop came from wholesale, which lost £5,140 (from £22,672 to £17,532), and the online shop, which lost £2,361 (from £5,219 to £2,858). Assam Breakfast 250 g lost £2,163 (from £3,837 to £1,674) and Glass Teapot 800 ml lost £1,766 (from £7,279 to £5,513). The gross margin went from 44.0% to 42.2%.",
+   "tries": 1,
+   "usd": 0.00042070000000000003,
+   "checked": true,
+   "wrong": [],
+   "seconds": 2.5
+  },
+  {
+   "text": "Revenue was £10,152, down 45.0% from £18,444 the month before. Orders fell from 66 to 39, and the average order went from £281.42 to £264.00. Wholesale lost £6,263 of revenue (from £14,647 to £8,384), the online shop lost £1,731, and the tea room lost £297. By product, the Tea Tasting Box lost £4,807 and the Glass Teapot 800 ml lost £3,331, while Jasmine Pearls 50 g brought in £1,370 more. Revenue was £20,848 below the target of £31,000.",
+   "tries": 1,
+   "usd": 0.00046869999999999995,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.341
+  },
+  {
+   "text": "Revenue fell 37.5% to $23,498 from $37,618 the month before. Orders dropped from 143 to 76, while the average order rose from $265.70 to $311.21. Wholesale had the largest drop, losing $11,393 (from $30,873 to $19,480), while the online shop lost $2,363 and the tea room lost $365. By product, Jasmine Pearls 50 g lost $3,904, Darjeeling First Flush 100 g lost $3,443, Assam Breakfast 250 g lost $2,042, and Tea Tasting Box lost $1,897.",
+   "tries": 1,
+   "usd": 0.00044269999999999997,
+   "checked": true,
+   "wrong": [],
+   "seconds": 2.825
+  },
+  {
+   "text": "Revenue was €30,529, up 7.1% from €28,509 the month before. Orders rose from 101 to 149 compared with the month before, while the average order fell from €284.65 to €207.06. Wholesale lost €2,412 of revenue, while the online shop brought €3,028 more and the tea room brought €1,403 more. By product, Darjeeling First Flush 100 g brought €984 more and Tea Tasting Box brought €622 more, while Glass Teapot 800 ml lost €717 of revenue. The target was €38,000, so revenue finished €7,471 below it.",
+   "tries": 1,
+   "usd": 0.0004681,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.162
+  },
+  {
+   "text": "Revenue was £23,994, up 88.0% from £12,761 the month before. Orders rose from 64 to 112, and the average order went from £203.67 to £217.76. Wholesale brought £8,535 more (from £9,031 to £17,566), the online shop brought £2,115 more (from £2,697 to £4,812), and the tea room brought £584 more (from £1,032 to £1,616). Glass Teapot 800 ml brought £3,884 more (from £1,877 to £5,761), and Tea Tasting Box brought £1,548 more (from £3,828 to £5,376). Darjeeling First Flush 100 g brought £1,600 more (from £868 to £2,468), and Rooibos Vanilla 100 g brought £1,448 more (from £500 to £1,948).",
+   "tries": 1,
+   "usd": 0.0006812999999999999,
+   "checked": true,
+   "wrong": [],
+   "seconds": 4.928
+  },
+  {
+   "text": "Revenue was $9,970, down 75.9% from $41,309 the month before. Revenue was $970 above the target of $9,000. Wholesale lost $26,622 of revenue, falling from $33,310 to $6,688. Glass Teapot 800 ml lost $12,440 of revenue, and Tea Tasting Box lost $7,452. Orders went from 149 to 62, and the average order went from $281.71 to $162.53.",
+   "tries": 1,
+   "usd": 0.00043309999999999996,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.293
+  },
+  {
+   "text": "Revenue was €33,434, up 6.5% from €31,399 the month before. Orders went from 151 to 132, while the average order went from €210.52 to €254.76. Wholesale brought €2,549 more (from €23,284 to €25,833) and Online shop brought €178 more, while Tea room lost €692 of revenue. Tea Tasting Box brought €2,271 more and Glass Teapot 800 ml brought €1,467 more, while Jasmine Pearls 50 g lost €1,399 of revenue.",
+   "tries": 1,
+   "usd": 0.0004254,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.411
+  },
+  {
+   "text": "Revenue was £30,410 in November 2026, up 129.7% from £13,237 the month before. That was £11,410 above the target of £19,000. Orders went from 60 to 136. Wholesale brought the most, £13,798 more (from £9,611 to £23,409), while the online shop brought £1,744 more (from £2,894 to £4,638) and the tea room brought £1,631 more (from £732 to £2,363). Glass Teapot 800 ml brought £4,382 more (from £3,097 to £7,479), and Assam Breakfast 250 g brought £3,032 more (from £1,192 to £4,224).",
+   "tries": 1,
+   "usd": 0.0005174,
+   "checked": true,
+   "wrong": [],
+   "seconds": 4.019
+  },
+  {
+   "text": "Revenue was $30,061, down 20.2% from $37,649 the month before. Wholesale lost $6,324 of revenue (from $29,712 to $23,388), while the online shop lost $702 and the tea room lost $561. Glass Teapot 800 ml lost $6,007 and Tea Tasting Box lost $3,524, partly offset by Earl Grey 100 g, which brought $1,464 more. Orders went from 149 to 124, and the average order went from $254.77 to $244.80.",
+   "tries": 1,
+   "usd": 0.0004737,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.471
+  },
+  {
+   "text": "Revenue was €26,657, down 12.5% from €30,450 the month before. Wholesale lost €3,620 of revenue, falling from €23,881 to €20,261, while the online shop brought €176 more. The tea room lost €349 of revenue, falling from €2,304 to €1,955. Peppermint Leaves 80 g lost €1,735 of revenue, falling from €2,580 to €845. Orders fell from 139 to 121, but revenue still finished €4,657 above the target of €22,000.",
+   "tries": 1,
+   "usd": 0.0004531,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.197
+  },
+  {
+   "text": "Revenue was £10,332, down 23.3% from £13,468 the month before. Wholesale lost £4,373 of revenue, while the online shop brought £1,110 more and the tea room brought £129 more. By product, Darjeeling First Flush 100 g lost £2,133 and Tea Tasting Box lost £1,609, while Jasmine Pearls 50 g brought £1,454 more. Orders went from 46 to 64, but the average order fell from £296.04 to £164.10.",
+   "tries": 1,
+   "usd": 0.0004243,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.073
+  },
+  {
+   "text": "Revenue was $22,366, up 15.1% from $19,432 the month before. Wholesale brought $4,707 more (from $13,191 to $17,898) the month before, while the Online shop lost $1,667 of revenue (from $4,335 to $2,668). Glass Teapot 800 ml brought $2,134 more (from $3,966 to $6,100), and Tea Tasting Box lost $571 of revenue (from $5,637 to $5,066). Orders went from 110 to 93 the month before, while the average order went from $179.85 to $243.71. The gross margin went from 45.5% to 43.5% the month before.",
+   "tries": 1,
+   "usd": 0.00047609999999999997,
+   "checked": true,
+   "wrong": [],
+   "seconds": 3.131
+  },
+  {
+   "text": "Revenue rose to £41,735, up 36.4% from £30,604 the month before. Revenue was £24,735 above the £17,000 target. Orders rose from 92 to 152, while the average order fell from £334.94 to £275.67. Wholesale brought the largest rise, adding £8,787 (from £26,004 to £34,791). The Glass Teapot 800 ml added £5,664 (from £6,827 to £12,491), the biggest product gain.",
+   "tries": 1,
+   "usd": 0.0002119,
+   "checked": true,
+   "wrong": [],
+   "seconds": 1.271
+  },
+  {
+   "text": "Revenue was €21,144, up 1.7% from €20,790 the month before. Wholesale brought €2,146 more, while the online shop lost €1,253 and the tea room lost €540. Jasmine Pearls 50 g lost €1,527, while Earl Grey 100 g brought €758 more, Glass Teapot 800 ml brought €612 more, and Tea Tasting Box brought €600 more. Orders went from 98 to 72, and the average order went from €213.36 to €295.47.",
+   "tries": 1,
+   "usd": 0.00040260000000000003,
+   "checked": true,
+   "wrong": [],
+   "seconds": 2.546
+  }
+ ]
+}

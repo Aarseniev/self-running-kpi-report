@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthly KPI report for Google Sheets and Excel that makes itself</title>
+<meta name="description" content="Paste your sales export. The spreadsheet cleans it, draws the report, says what changed and mails a PDF on the first of the month. Try it with messy data.">
+<meta property="og:title" content="Paste the export. The report is done.">
+<meta property="og:image" content="https://aarseniev.github.io/self-running-kpi-report/assets/cover.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314284b'/><path d='M8 24v-7h4v7zm6 0V12h4v12zm6 0V7h4v17z' fill='%23fff'/></svg>">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="style.css">
+<script src="menu.js" defer></script>
+<script src="logic.js" defer></script>
+</head>
+<body>
+<header class="hero">
+  <nav class="menu" data-ts-menu><a href="#" rel="home">KPI report</a><a href="#try">Try it</a><a href="#results">Results</a><a href="#cost">Costs</a><a href="https://github.com/Aarseniev/self-running-kpi-report">Code</a><a href="#hire" data-ts-keep>What you get</a></nav>
+  <h1 class="ts-title">Paste the export. The&nbsp;report is done.</h1>
+  <p class="context">Your spreadsheet cleans the rows, draws the charts and says what changed. On the first of the month it mails the PDF.</p>
+  <a class="btn" href="#try">Try it with messy data</a>
+  <div class="work"><pre id="wall" aria-hidden="true"></pre><div class="sheet" id="hero-report" aria-label="The finished report for the made-up shop"></div></div>
+</header>
+<main>
+<section class="problem"><div class="wrap">
+  <h2 class="ts-title">The report is the same every month. So is the work.</h2>
+  <div><p>You export the sales, fix the dates, delete double rows, copy formulas down and repair the chart. Then someone changes an old row, and last month's number is different from the one you already sent.</p>
+  <p>This spreadsheet does the repeating part by itself. You only paste the export.</p></div>
+</div></section>
+
+<section class="try" id="try"><div class="wrap">
+  <h2 class="ts-title">Give it a messy export</h2>
+  <p class="lead">These three files come from a made-up tea shop. They have mixed dates, missing prices, double rows and test orders from the future. You can also change the rows, or paste your own. Your rows stay in your browser. Only the Claude button sends something: the totals with the names of channels and products.</p>
+  <div class="picks" id="picks" role="group" aria-label="Example exports"></div>
+  <div class="desk">
+    <div class="paste"><label for="raw">Raw data</label><textarea id="raw" spellcheck="false" wrap="off" autocomplete="off"></textarea>
+      <div class="set"><label>Currency <select id="currency"><option>£</option><option>$</option><option>€</option></select></label><label>Monthly target <input id="target" inputmode="numeric" value="12000" size="7"></label></div>
+      <p id="status" role="status"></p></div>
+    <div><div class="sheet" id="report" aria-live="off"></div>
+      <div class="keys"><button class="btn" type="button" id="ask">Let Claude write the comment</button><button class="btn plain" type="button" id="lock">Lock the month</button><button class="btn plain" type="button" id="print">Save as PDF</button></div>
+      <p id="said" role="status"></p></div>
+  </div>
+  <div class="bad"><h3 id="bad-title">Lines that need a look</h3><div class="scroll" tabindex="0" role="region" aria-labelledby="bad-title"><table><thead><tr><th>Line</th><th>Why it was not used</th><th>The line</th></tr></thead><tbody id="bad"></tbody></table></div></div>
+</div></section>
+
+<section class="locked"><div class="wrap">
+  <div><h2 class="ts-title">A locked month stays as you sent it</h2><p>When you lock a month, its clean rows go to an archive. If someone edits an old order later, the report does not move. The changed line shows up in the list of problems, so you can decide.</p></div>
+  <div class="change"><label for="units">Someone changes an order of <span id="units-was"></span> pieces from November to <output id="units-now"></output></label><input type="range" id="units" min="1" max="200" value="90">
+    <dl><div><dt>Without the lock, November becomes</dt><dd id="open"></dd></div><div class="kept"><dt>With the lock, November stays</dt><dd id="kept"></dd></div></dl></div>
+</div></section>
+
+<section class="how" id="how"><div class="wrap">
+  <h2 class="ts-title">What happens on the first of the month</h2>
+  <ol class="flow">
+    <li class="you"><b>You paste the export</b>Shop system, till or bookkeeping. The column names may differ.</li>
+    <li><b>The rows are cleaned</b>Dates, prices, spelling, double rows. Bad lines go to a list with the reason.</li>
+    <li><b>The numbers are calculated</b>Revenue, orders, refunds, margin, new customers, channels and products.</li>
+    <li><b>Claude writes the comment</b>It gets the totals only. Code checks every number in the text.</li>
+    <li><b>The PDF is mailed</b>One page to everybody on your list. It goes out once.</li>
+    <li><b>The month is locked</b>Only if every line could be read. Otherwise you decide.</li>
+  </ol>
+  <p class="under">If the export is missing, you get a reminder on the 1st, 3rd and 7th. The report goes out the morning after you paste it. Everything lives in your own spreadsheet. There is no server.</p>
+</div></section>
+
+<section class="comment"><div class="wrap">
+  <div class="top"><h2 class="ts-title">Try to sneak in a wrong number</h2><p>Claude wrote these sentences from the first example. Change a number, or turn “rose” into “fell”. The same check runs before a comment gets into your report.</p></div>
+  <div id="check"></div>
+  <p class="under">If a number is wrong, Claude has to correct it. If it is wrong again, or if Claude does not answer, the report uses simple ready-made sentences instead. The check looks at numbers and directions. It cannot judge every word, so read the comment before you forward it.</p>
+</div></section>
+
+<section class="both"><div class="wrap">
+  <h2 class="ts-title">Google Sheets or Excel</h2>
+  <figure><img src="assets/excel-report.png" width="1241" height="1556" loading="lazy" alt="The one-page PDF from Excel: a comment, eight numbers, revenue by month, by channel and by product"><figcaption>The PDF that Excel made from another test file of the same shop.</figcaption></figure>
+  <div><div class="scroll" tabindex="0" role="region" aria-label="Comparison"><table><thead><tr><th></th><th>Google Sheets</th><th>Excel for Windows</th></tr></thead><tbody>
+    <tr><th scope="row">Cleaning</th><td>Apps Script</td><td>Power Query</td></tr>
+    <tr><th scope="row">Lock the month</th><td>Menu, or by itself</td><td>Button</td></tr>
+    <tr><th scope="row">PDF by mail</th><td>By itself on the 1st</td><td>Button, you press Send in Outlook</td></tr>
+    <tr><th scope="row">Comment</th><td>Claude, checked</td><td>Ready-made sentences</td></tr>
+  </tbody></table></div>
+  <p>Excel has no Claude comment on purpose. Anyone who gets the file could read a key that is stored in it.</p>
+  <p><a class="btn plain" href="assets/KPI-Report.xlsm" download>Download the Excel file</a></p>
+  <p class="small">Windows blocks macros in downloaded files. Right-click the file, open Properties and tick Unblock. The <a href="https://github.com/Aarseniev/self-running-kpi-report/tree/main/excel">code of the macros</a> is open to read first.</p></div>
+</div></section>
+
+<section class="results" id="results"><div class="wrap">
+  <h2 class="ts-title"><span>2,301 of 2,301</span> good lines read correctly</h2>
+  <div class="facts"><p>The test files have 2,457 lines in six export styles. All <b>134 bad lines</b> were found and kept out of the numbers. I made the files myself together with the rules, so your export may still bring a surprise. Then it lands in the list of problems.</p>
+  <p>Excel and Google Sheets give <b>the same rows and the same months</b> for all six files. One update in Excel took 3 to 10 seconds on my computer.</p>
+  <p>Claude wrote 40 test comments, and <b>all 40 passed the number check</b> at the first try. A comment typically takes 3 seconds and costs about $0.0004.</p></div>
+  <p class="under"><a href="https://github.com/Aarseniev/self-running-kpi-report#results">How this was measured</a></p>
+</div></section>
+
+<section class="wrongs"><div class="wrap">
+  <h2 class="ts-title">When something is not right</h2>
+  <dl>
+    <div><dt>A column is missing</dt><dd>You are told which one. The old report stays as it is.</dd></div>
+    <div><dt>The same export is pasted twice</dt><dd>Double lines are counted once and listed.</dd></div>
+    <div><dt>Claude is down</dt><dd>The report goes out on time with the ready-made sentences.</dd></div>
+    <div><dt>Google cannot make the PDF</dt><dd>You get a message with the reason, and it is tried again the next morning.</dd></div>
+  </dl>
+  <p class="under">These cases run as automatic tests. The Excel file was tested in real Excel. The Google version was tested with stand-ins for Google's services, not yet in a live account. In your project we run it in your account together before you rely on it.</p>
+</div></section>
+
+<section class="cost" id="cost"><div class="wrap">
+  <div><h2 class="ts-title">Monthly running costs</h2><p>Everything runs in accounts you already have. Prices were checked in December 2026 and can change.</p></div>
+  <table><tbody><tr><td>Google Sheets, Apps Script and mail</td><td>$0</td></tr><tr><td>Claude, for one comment a month</td><td>under 1 cent</td></tr><tr><td>Excel version</td><td>your Microsoft 365 plan</td></tr><tr><td>Server</td><td>none</td></tr></tbody></table>
+  <p class="stack"><b>Built with</b> Google Apps Script, Google Sheets, Power Query, VBA, the Claude API and Node for the tests and this demo.</p>
+</div></section>
+
+<section class="hire" id="hire"><div class="wrap">
+  <h2 class="ts-title">What you get if you hire me</h2>
+  <ol>
+    <li><b>Your own export first</b>You send one file without private data. I show you what the rules make of it.</li>
+    <li><b>A short plan and a fixed price</b>You know which numbers will be in the report before work starts.</li>
+    <li><b>Your numbers and your look</b>Your KPIs, channels, targets, colours and logo.</li>
+    <li><b>Everything in your account</b>The spreadsheet, the code and the Claude key belong to you.</li>
+    <li><b>A setup guide and a short video</b>Your team can work with it without me.</li>
+    <li><b>14 days of free fixes</b>If something does not work as agreed after delivery, I fix it.</li>
+  </ol>
+  <p class="send">Send me a message on Upwork. Tell me where your sales data comes from and who reads the report.</p>
+</div></section>
+</main>
+<footer><div class="wrap">Quillbrook Tea, its orders and its customers are fictional. <a href="https://github.com/Aarseniev/self-running-kpi-report">Source code and setup guide on GitHub</a>.</div></footer>
+<div id="tip" role="tooltip" hidden></div>
+<script type="module" src="page.js"></script>
+</body>
+</html>

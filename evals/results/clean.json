@@ -1,0 +1,49 @@
+{
+ "total": {
+  "lines": 2457,
+  "good": 2301,
+  "good read right": 2301,
+  "bad": 134,
+  "bad caught": 134,
+  "other": 22,
+  "other skipped": 22
+ },
+ "files": {
+  "webshop": {
+   "good": 392,
+   "right": 392,
+   "bad": 21,
+   "caught": 21
+  },
+  "till": {
+   "good": 386,
+   "right": 386,
+   "bad": 22,
+   "caught": 22
+  },
+  "american": {
+   "good": 404,
+   "right": 404,
+   "bad": 25,
+   "caught": 25
+  },
+  "german": {
+   "good": 365,
+   "right": 365,
+   "bad": 21,
+   "caught": 21
+  },
+  "typed": {
+   "good": 386,
+   "right": 386,
+   "bad": 24,
+   "caught": 24
+  },
+  "books": {
+   "good": 368,
+   "right": 368,
+   "bad": 21,
+   "caught": 21
+  }
+ }
+}

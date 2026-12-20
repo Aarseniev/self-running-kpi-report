@@ -1,0 +1,14 @@
+{
+ "rows": 2301,
+ "rows the same": 2301,
+ "problems": 134,
+ "problems the same": 134,
+ "seconds for one update": [
+  3.0,
+  3.2,
+  3.3,
+  5.4,
+  5.8,
+  10.3
+ ]
+}

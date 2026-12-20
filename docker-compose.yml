@@ -1,0 +1,13 @@
+# The comment service of the demo page. A client does not need it: there the spreadsheet asks Claude itself.
+services:
+  comment:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports: ["127.0.0.1:8000:8000"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes: ["data:/data"]
+    logging: {options: {max-size: 5m, max-file: "2"}}
+volumes: {data: {}}
