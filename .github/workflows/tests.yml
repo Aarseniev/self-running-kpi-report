@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: {node-version: 24}
       - run: npm ci --prefix demo --no-audit --no-fund
-      - run: node --test tests/
+      - run: node --test "tests/*.test.mjs"
       - run: node evals/clean.mjs
       - run: docker build -q -t kpi-demo .
       - run: |

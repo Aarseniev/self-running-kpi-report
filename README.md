@@ -115,7 +115,7 @@ site/     the demo page
 
 ```
 npm ci --prefix demo
-node --test tests/
+node --test "tests/*.test.mjs"
 ```
 
 The demo service is only for the public page. It gets the totals of two months, never the rows. Each visitor has 10 comments an hour, and all visitors together have $0.10 a day. After that the page keeps the ready-made sentences. To run it yourself, copy `.env.example` to `.env`, fill in your key and start `docker compose up -d`.
